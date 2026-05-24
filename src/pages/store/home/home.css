@@ -1,0 +1,130 @@
+:root{
+    --color-primario: #ff6347;
+    --color-fondo: #f0f0f0;
+    --color-texto: #333;
+    --color-blanco: #fff;
+    --color-borde: #ddd;
+    --color-focus: #ff4500;
+}
+
+body{
+    margin: 0;
+}
+
+header{
+    background-color: #ff6347;
+    display: flex;
+    flex-direction: column;
+}
+
+header h1{
+    color: var(--color-blanco);
+    align-self: center;
+}
+
+header nav{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+header nav a{
+    color: var(--color-blanco);
+    font-style: none;
+    padding: 1rem;
+}
+
+main{
+    display: grid;
+    min-height: 100vh; 
+    margin: 0;
+    grid-template-columns: 1fr 4fr;
+    grid-template-rows: auto 1fr;
+    grid-template-areas: 
+    "titulo titulo"
+    "menu   catalogo";
+    gap: 0 1rem;
+    padding: 1rem;
+    background-color: var(--color-fondo);
+}
+
+main h2{
+    grid-area: titulo;
+}
+
+#filters-sidebar{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+    padding: .6rem;
+    border: .1rem solid;
+    border-color: var(--color-borde);
+    border-radius: 8px;
+    background-color: var(--color-blanco);
+    grid-area: menu;
+}
+
+#categories-list{
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+#clear-filters-btn{
+    margin: 1rem 0;
+    display: inline-block;
+    padding: .6rem;
+    margin: .4rem 0 0 0;
+    border: none;
+    border-radius: 4px;
+    font-size: 1em;
+    font-weight: bold;
+}
+
+#catalogo-container{
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    grid-auto-rows: 1fr;
+}
+
+#products-section{
+    grid-area: catalogo;
+}
+
+.product{
+    display: flex;
+    flex-direction: column;
+    padding: .6rem;
+    border: .1rem solid;
+    border-color: var(--color-borde);
+    border-radius: 8px;
+    background-color: var(--color-blanco);
+    align-items: space-around;
+}
+
+.product > *{
+    margin: .6rem .2rem;
+}
+
+.product h3{
+    font-style: var(--color-texto);
+}
+
+.product button{
+    display: inline-block;
+    padding: .6rem;
+    margin: .4rem 0 0 0;
+    border: none;
+    border-radius: 4px;
+    font-size: 1em;
+    font-weight: bold;
+    width: 100%;
+    margin-top: auto;
+}
+
+footer{
+    padding: 1rem;
+    background-color: var(--color-texto);
+    color: var(--color-blanco);
+}

@@ -1,0 +1,92 @@
+:root{
+    --color-primario: #ff6347;
+    --color-fondo: #f0f0f0;
+    --color-texto: #333;
+    --color-blanco: #fff;
+    --color-borde: #ddd;
+    --color-focus: #ff4500;
+}
+
+body{
+    margin: 0;
+}
+
+header{
+    background-color: #ff6347;
+    display: flex;
+    flex-direction: column;
+}
+
+header h1{
+    color: var(--color-blanco);
+    align-self: center;
+}
+
+header nav{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+header nav a{
+    color: var(--color-blanco);
+    font-style: none;
+    padding: 1rem;
+}
+
+main{
+    padding: 1rem;
+    background-color: var(--color-fondo);
+    height: 100vh;
+}
+
+th, td{
+    padding: 1rem;
+}
+
+.quantity-input{
+    padding: .6rem;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    width: 5rem;
+}
+
+.remove-btn{
+    margin: 1rem 0;
+    display: inline-block;
+    padding: .6rem  ;
+    margin: .4rem 0 0 0;
+    border: none;
+    border-radius: 4px;
+    font-size: 1em;
+    font-weight: bold;
+}
+
+.checkout-btn{
+    margin: 1rem 0;
+    display: inline-block;
+    padding: .6rem;
+    margin: .4rem 0 0 0;
+    border: none;
+    border-radius: 4px;
+    font-size: 1em;
+    font-weight: bold;
+}
+
+.clear-cart-btn{
+    margin: 1rem 0;
+    display: inline-block;
+    padding: .6rem;
+    margin: .4rem 0 0 0;
+    border: none;
+    border-radius: 4px;
+    font-size: 1em;
+    font-weight: bold;
+}
+
+footer{
+    padding: 1rem;
+    background-color: var(--color-texto);
+    color: var(--color-blanco);
+}
